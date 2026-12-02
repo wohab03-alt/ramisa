@@ -1,4 +1,4 @@
-const CACHE = 'ramisa-pathshala-v9';
+const CACHE = 'ramisa-pathshala-v10';
 const CORE = [
   './',
   './index.html',
