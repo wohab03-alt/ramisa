@@ -2,6 +2,7 @@ const CACHE = 'ramisa-pathshala-v10';
 const CORE = [
   './',
   './index.html',
+  './animals.js',
   './manifest.webmanifest',
   './favicon.ico',
   './icons/icon-192.png',
