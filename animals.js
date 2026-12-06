@@ -128,4 +128,6 @@ document.getElementById('app').addEventListener('click',function(e){
   else if(a==='animans'){animAns(parseInt(b.getAttribute('data-v'),10))}
   else if(a==='animhear'){if(AD&&S.screen==='animgame')animSayQ()}
 });
+/* প্রথমবার খোলার সময় হোম পর্দা আগেই আঁকা হয়ে গেছে, তাই আবার আঁকি */
+if(S.screen==='home')render();
 })();
